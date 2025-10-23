@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teclado</title>
+    <link rel="stylesheet" href="./estilo.css">
+    <script src="./main.js"></script>
+</head>
+
+<body>
+    <div class="container teclado">
+        <div class="botoes_superiores">
+            <div class="display_container">
+                <div class="container display"></div>
+                <div class="controles_display">
+                    <div class="container controle"></div>
+                    <div class="container controle"></div>
+                    <div class="container controle"></div>
+                </div>
+            </div>
+            <div class="container potenciometros_container">
+                <div class="potenciometros"></div>
+                <div class="acionadores_potenciometros"></div>
+            </div>
+            <div class="container efeitos"></div>
+        </div>
+        <div class="teclas">
+            <div class="pretas">
+                <button onclick="tocarAudio('Csus2')" class="container tecla tecla_preta"></button>
+                <button onclick="tocarAudio('Dsus2')" class="container tecla tecla_preta"></button>
+                <div class="tecla"></div>
+                <button onclick="tocarAudio('Fsus2')" class="container tecla tecla_preta"></button>
+                <button onclick="tocarAudio('Gsus2')" class="container tecla tecla_preta"></button>
+                <button onclick="tocarAudio('Asus2')" class="container tecla tecla_preta"></button>
+                <div class="tecla"></div>
+                <button onclick="tocarAudio('Csus3')" class="container tecla tecla_preta"></button>
+                <button onclick="tocarAudio('Dsus3')" class="container tecla tecla_preta"></button>
+                <div class="tecla"></div>
+                <button onclick="tocarAudio('Fsus3')" class="container tecla tecla_preta"></button>
+                <button onclick="tocarAudio('Gsus3')" class="container tecla tecla_preta"></button>
+                <button onclick="tocarAudio('Asus3')" class="container tecla tecla_preta"></button>
+                <div class="tecla"></div>
+            </div>
+            <div class="brancas">
+                <button onclick="tocarAudio('Csus2')" class="container tecla"></button>
+                <button onclick="tocarAudio('D2')" class="container tecla"></button>
+                <button onclick="tocarAudio('E2')" class="container tecla"></button>
+                <button onclick="tocarAudio('F2')" class="container tecla"></button>
+                <button onclick="tocarAudio('G2')" class="container tecla"></button>
+                <button onclick="tocarAudio('A2')" class="container tecla"></button>
+                <button onclick="tocarAudio('B2')" class="container tecla"></button>
+                <button onclick="tocarAudio('C3')" class="container tecla"></button>
+                <button onclick="tocarAudio('D3')" class="container tecla"></button>
+                <button onclick="tocarAudio('E3')" class="container tecla"></button>
+                <button onclick="tocarAudio('F3')" class="container tecla"></button>
+                <button onclick="tocarAudio('G3')" class="container tecla"></button>
+                <button onclick="tocarAudio('A3')" class="container tecla"></button>
+                <button onclick="tocarAudio('B3')" class="container tecla"></button>
+                <button onclick="tocarAudio('C4')" class="container tecla"></button>
+            </div>
+        </div>
+    </div>
+
+    <audio src="./assets/sons/C2.mp3" id="C2"></audio>
+    <audio src="./assets/sons/Csus2.mp3" id="Csus2"></audio>
+    <audio src="./assets/sons/D2.mp3" id="D2"></audio>
+    <audio src="./assets/sons/Dsus2.mp3" id="Dsus2"></audio>
+    <audio src="./assets/sons/E2.mp3" id="E2"></audio>
+    <audio src="./assets/sons/F2.mp3" id="F2"></audio>
+    <audio src="./assets/sons/Fsus2.mp3" id="Fsus2"></audio>
+    <audio src="./assets/sons/G2.mp3" id="G2"></audio>
+    <audio src="./assets/sons/Gsus2.mp3" id="Gsus2"></audio>
+    <audio src="./assets/sons/A2.mp3" id="A2"></audio>
+    <audio src="./assets/sons/Asus2.mp3" id="Asus2"></audio>
+    <audio src="./assets/sons/B2.mp3" id="B2"></audio>
+    <audio src="./assets/sons/C3.mp3" id="C3"></audio>
+    <audio src="./assets/sons/Csus3.mp3" id="Csus3"></audio>
+    <audio src="./assets/sons/D3.mp3" id="D3"></audio>
+    <audio src="./assets/sons/Dsus3.mp3" id="Dsus3"></audio>
+    <audio src="./assets/sons/E3.mp3" id="E3"></audio>
+    <audio src="./assets/sons/F3.mp3" id="F3"></audio>
+    <audio src="./assets/sons/Fsus3.mp3" id="Fsus3"></audio>
+    <audio src="./assets/sons/G3.mp3" id="G3"></audio>
+    <audio src="./assets/sons/Gsus3.mp3" id="Gsus3"></audio>
+    <audio src="./assets/sons/A3.mp3" id="A3"></audio>
+    <audio src="./assets/sons/Asus3.mp3" id="Asus3"></audio>
+    <audio src="./assets/sons/B3.mp3" id="B3"></audio>
+    <audio src="./assets/sons/C4.mp3" id="C4"></audio>
+    
+</body>
+
+</html>

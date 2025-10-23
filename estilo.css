@@ -1,0 +1,93 @@
+:root {
+    --cores-linhas: #4A4B47;
+    --teclas-pretas: #63615D;
+}
+
+.container {
+    border: solid 4px;
+    border-radius: 12px;
+    border-color: var(--cores-linhas);
+    display: flex;
+    flex-direction: column;
+}
+
+.teclado {
+    width: 800px;
+    height: 500px;
+}
+
+.botoes_superiores {
+    display: flex;
+}
+
+.display_container {
+    height: 150px;
+    flex-grow: 1;
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.potenciometros_container {
+    height: 150px;
+    flex-grow: 1;
+    margin: 10px;
+    padding: 10px;
+}
+
+.efeitos {
+    height: 150px;
+    flex-grow: 1;
+    margin: 10px;
+    padding: 10px;
+}
+
+.display {    
+    flex-grow: 1;
+    margin: 3px 15px 3px 15px;
+}
+
+.controles_display {    
+    flex-grow: 1;
+    margin: 3px;
+    display: flex;
+    flex-direction: row;
+}
+
+.controle {
+    flex-grow: 1;
+    margin: 15px;
+}
+
+.teclas {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.pretas {
+    height: 80px;
+    margin: 0 37px 15px 37px;
+    position: absolute;
+    z-index: 10; /* Garante que este item fique na frente */
+    width: 715px;
+    height: 150px;
+    display: flex;
+    flex-direction: row;
+}
+
+.brancas {
+    height: 270px;
+    margin: 0 15px 0 15px;
+    display: flex;
+    flex-direction: row;
+}
+
+.tecla {
+    flex-grow: 1;
+}
+
+.tecla_preta {    
+    background-color: var(--teclas-pretas);
+}
